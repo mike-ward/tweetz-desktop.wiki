@@ -1,7 +1,7 @@
 
 ### Getting Started
 
-Tweetz requires Windows Vista or Windows 7 and an Internet connection
+Tweetz requires Windows 7 or later and an Internet connection
 
 -   Download the latest version and install it.
 -   The first time the program is started it will present a
