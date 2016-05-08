@@ -13,7 +13,7 @@ Tweetz requires Windows Vista or Windows 7 and an Internet connection
     ""Allow""  
     ![example twitter security](http://mike-ward.net/cdn/images/tweetz/twitter-allow.png)
 -   Next you'll see a PIN number. Copy it (Ctrl+C)  
-    ![example login](htttp://mike-ward.net/cdn/images/tweetz/twitter-pin.png)
+    ![example login](http://mike-ward.net/cdn/images/tweetz/twitter-pin.png)
 -   ... and paste it into Tweetz  
     ![example login](http://mike-ward.net/cdn/images/tweetz/tweetz-login.png)
 -   Click the login button (Note: PIN numbers can only be used once. If you
