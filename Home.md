@@ -7,15 +7,15 @@ Tweetz requires Windows Vista or Windows 7 and an Internet connection
 -   After the gadget installs, it should automatically start up and present a
     login page. Click the Get PIN button. *Tweetz uses an advanced version of
     authentication that does not use or store your password.*  
-    ![example of get\_pin](htttp://mike-ward.net/cdn/images/tweetz/tweetz-getpin.png)
+    ![example of get\_pin](http://mike-ward.net/cdn/images/tweetz/tweetz-getpin.png)
 -   Your browser should appear. If you're already logged into twitter, you'll
     see a page asking for your permission to access your twitter account. Click
     ""Allow""  
-    ![example twitter security](htttp://mike-ward.net/cdn/images/tweetz/twitter-allow.png)
+    ![example twitter security](http://mike-ward.net/cdn/images/tweetz/twitter-allow.png)
 -   Next you'll see a PIN number. Copy it (Ctrl+C)  
     ![example login](htttp://mike-ward.net/cdn/images/tweetz/twitter-pin.png)
 -   ... and paste it into Tweetz  
-    ![example login](htttp://mike-ward.net/cdn/images/tweetz/tweetz-login.png)
+    ![example login](http://mike-ward.net/cdn/images/tweetz/tweetz-login.png)
 -   Click the login button (Note: PIN numbers can only be used once. If you
     close the gadget, you'll have to get a new PIN)
 
