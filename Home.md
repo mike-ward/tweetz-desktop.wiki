@@ -1,6 +1,4 @@
 
-This page is a work in progress. Suggestions and corrections are always welcomed - Mike
-
 ### Getting Started
 
 Tweetz requires Windows Vista or Windows 7 and an Internet connection
@@ -9,15 +7,15 @@ Tweetz requires Windows Vista or Windows 7 and an Internet connection
 -   After the gadget installs, it should automatically start up and present a
     login page. Click the Get PIN button. *Tweetz uses an advanced version of
     authentication that does not use or store your password.*  
-    ![example of get\_pin](/cdn/images/tweetz/tweetz-getpin.png)
+    ![example of get\_pin](htttp://mike-ward.net/cdn/images/tweetz/tweetz-getpin.png)
 -   Your browser should appear. If you're already logged into twitter, you'll
     see a page asking for your permission to access your twitter account. Click
     ""Allow""  
-    ![example twitter security](/cdn/images/tweetz/twitter-allow.png)
+    ![example twitter security](htttp://mike-ward.net/cdn/images/tweetz/twitter-allow.png)
 -   Next you'll see a PIN number. Copy it (Ctrl+C)  
-    ![example login](/cdn/images/tweetz/twitter-pin.png)
+    ![example login](htttp://mike-ward.net/cdn/images/tweetz/twitter-pin.png)
 -   ... and paste it into Tweetz  
-    ![example login](/cdn/images/tweetz/tweetz-login.png)
+    ![example login](htttp://mike-ward.net/cdn/images/tweetz/tweetz-login.png)
 -   Click the login button (Note: PIN numbers can only be used once. If you
     close the gadget, you'll have to get a new PIN)
 
@@ -32,29 +30,7 @@ Because it's a gadget, it also has a few advantages in how it works with Windows
 
 ### Shortcuts
 
-Main Gadget
-
--   **Ctrl+D** Show markup (useful for writing themes)
--   **Ctrl+Q** Change themes
--   **Ctrl+S** Compose a new tweet
--   **PgUp** Scroll up one tweet
--   **PgDn** Scroll down one tweet
--   **Up Arrow** Scroll up one tweet
--   **Down Arrow** Scroll down one tweet
--   **Home** Scroll to top (first tweet)
--   **End** Scroll to bottom (last tweet)
--   Compose Tweets
--   **Ctrl+K** Shorten urls
--   **Ctrl+S** Send tweet
--   **Esc** Cancel
--   elected Tweet (Same as Context Menu)
--   **R** Reply
--   **Shift+R** Reply to all @mention in tweet
--   **M** Send a direct message to tweet author
--   **T** Retweet (old school)
--   **Shift-T** Retweet (new style)
--   **F** Mark as favorite
--   **Ctrl+C** Copy tweet to clipboard
+You can get a list of shortcuts by pressing ? in the main window.
 
 ### Scrolling
 
